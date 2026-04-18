@@ -25,4 +25,5 @@ research-project/
 ├── backend.py       # LangGraph nodes, state machine, and agent logic
 ├── schema.py        # Shared ResearchState definitions
 ├── .env             # API keys (excluded from Git)
+└── requirements.txt #requirements file
 └── README.md        # Project documentation
